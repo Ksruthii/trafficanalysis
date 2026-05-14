@@ -1,0 +1,35 @@
+{
+  "root": "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1",
+  "exists": true,
+  "num_images": 1418,
+  "num_labels": 1420,
+  "suffix_counts": {
+    ".txt": 2,
+    ".jpg": 1418,
+    ".xml": 1418
+  },
+  "sample_images": [
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_0.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_10.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_100.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1000.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1001.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1002.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1003.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1004.jpg",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\images\\frame_1005.jpg"
+  ],
+  "sample_labels": [
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\test.txt",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\trainval.txt",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_0.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_1.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_10.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_100.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_1000.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_1001.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_1002.xml",
+    "C:\\Users\\sruthi\\Downloads\\archive\\IITM-HeTra_v2\\Dataset-1\\xmls\\frame_1003.xml"
+  ]
+}

@@ -1,0 +1,25 @@
+classes:
+  names: ["bike", "car", "bus"]
+training:
+  imgsz: 416
+  epochs: 10
+  batch: 2
+  device: "cpu"
+  workers: 0
+  patience: 5
+  seed: 42
+  project: "runs"
+  yolo_model: "yolov8n.pt"
+  rtdetr_model: "rtdetr-l.pt"
+tracking:
+  tracker: "bytetrack.yaml"
+  conf: 0.25
+  iou: 0.5
+signal:
+  yellow_s: 3.0
+  all_red_s: 1.0
+  buffer_s: 2.0
+prediction:
+  sf0: 1800
+  beta: 2.5
+  jam_density: 0.22

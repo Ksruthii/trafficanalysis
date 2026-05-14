@@ -1,0 +1,12 @@
+{
+  "ttc_physics_s": 39.16759507647159,
+  "ttc_ml_s": 2.2097616060225844,
+  "physics_weight": 0.8757396809826841,
+  "final_time_to_clear_s": 34.57520289924476,
+  "recommended_green_signal_s": 40.57520289924476,
+  "vehicle_count": 12,
+  "frame_peak_count": 2,
+  "frames_with_detections": 705,
+  "density_veh_per_m2": 0.1959,
+  "avg_speed_kmh": 10.0
+}
